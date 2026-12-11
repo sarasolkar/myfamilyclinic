@@ -2,7 +2,6 @@ import "../../styles/variables.css";
 import '../../styles/responsive.css';
 import '../../styles/typography.css';
 import './glance.css';
-import docvist from '../../assets/Glance/docvist.mov'
 import vid from '../../assets/Glance/vid.png'
 function Glance(){
     return(
