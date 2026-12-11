@@ -1,0 +1,553 @@
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    overflow-x: clip;
+}
+
+.container {
+    width: min(100% - 32px, 1440px);
+    margin-inline: auto;
+}
+
+.logo {
+    height: clamp(24px, 7.22222vw, 104px);
+    width: auto;
+}
+
+.our-services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    height: auto;
+    width: 100%;
+}
+
+.service-cards {
+    flex: 1 1 280px;
+    min-width: 0;
+    height: auto;
+}
+
+@media (min-width: 1025px) {
+
+    .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: var(--color-background, #fff);
+        display: flex;
+        align-items: center;
+        height: clamp(24px, 7.22222vw, 104px);
+        justify-content: space-between;
+        padding-inline: clamp(24px, 7.43vw, 107px);
+        padding-block: clamp(24px, 2.01vw, 29px);
+    }
+
+    .navbar img {
+        flex-shrink: 0;
+    }
+
+    .herosection {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: flex-start;
+        justify-content: flex-start;
+        width: 100%;
+        min-height: 755px;
+        height: auto;
+        padding-inline: clamp(24px, 7.6vw, 109.5px);
+        padding-block: clamp(40px, 3.3vw, 48px);
+        gap: clamp(16px, 2.15vw, 31px);
+        background: var(--color-hero-gradient);
+    }
+
+    .text-summary-hero {
+        width: 100%;
+        max-width: 713px;
+        height: auto;
+        margin-top: clamp(10px, 2.01vw, 29px);
+        margin-bottom: 0;
+    }
+
+    .information {
+        display: grid;
+        align-self: flex-start;
+        width: min(100%, 1222px);
+        min-width: 0;
+        margin-top: clamp(40px, 6.111vw, 88px);
+    }
+
+    .text-mini-sum1-hero {
+        width: 100%;
+        max-width: 670px;
+        height: auto;
+        margin-top: clamp(10px, 1.52vw, 22px);
+        margin-bottom: 0;
+        color: var(--color-text-on-primary);
+    }
+
+    .text-mini-sum2-hero {
+        width: 100%;
+        max-width: 556px;
+        height: auto;
+        margin-top: clamp(10px, 1.52vw, 22px);
+        margin-bottom: 0;
+        color: var(--color-text-on-primary);
+    }
+
+    .healthcareservices {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        padding-inline: clamp(24px, 8.33vw, 120px);
+        padding-block: 64px;
+    }
+
+    .our-services {
+        box-sizing: border-box;
+        align-items: start;
+        display: flex;
+        flex-wrap: nowrap;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        gap: 32px;
+        margin-inline: 0;
+    }
+
+    .service-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        min-width: 0;
+        min-height: 411px;
+    }
+
+    .gettoknowus {
+        box-sizing: border-box;
+        display: flex;
+        flex-wrap: nowrap;
+        padding-inline: clamp(24px, 7.57vw, 109px);
+        padding-block: clamp(24px, 6.25vw, 90px);
+        gap: clamp(16px, 6.07vw, 87.5px);
+    }
+
+    .myfamilyataglance {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        padding-inline: clamp(24px, 7.6vw, 109.5px);
+        padding-block: clamp(24px, 5.41vw, 78px);
+        gap: clamp(16px, 5.6vw, 82px);
+    }
+
+    .testimonies {
+        display: grid;
+        align-items: stretch;
+        padding-inline: clamp(24px, 7.6vw, 109.5px);
+        padding-block: clamp(24px, 9.166vw, 133px);
+    }
+
+    .doctorinfo {
+        display: grid;
+        align-items: stretch;
+        padding-inline: clamp(24px, 7.6vw, 109.5px);
+        padding-block: clamp(24px, 6.94vw, 100px);
+    }
+
+    .faq {
+        padding-inline: clamp(24px, 7.6vw, 109.5px);
+        padding-block: clamp(24px, 6.94vw, 100px);
+    }
+
+    .footer {
+        display: grid;
+        align-items: stretch;
+        padding-inline: clamp(24px, 7.6vw, 109.5px);
+        padding-block: clamp(24px, 4.44vw, 64px);
+    }
+}
+
+@media (max-width: 1024px) {
+
+    .navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-inline: clamp(24px, 4vw, 40px);
+        padding-block: 20px;
+    }
+
+    .herosection {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        width: 100%;
+        min-height: auto;
+        padding-inline: clamp(24px, 4vw, 40px);
+        padding-block: 36px;
+        gap: 24px;
+        background: var(--color-hero-gradient);
+    }
+
+    .text-summary-hero {
+        flex: 1;
+        min-width: 0;
+        max-width: 100%;
+        margin-top: 0;
+    }
+
+    .information {
+        display: grid;
+        flex: 1;
+        min-width: 0;
+        width: 100%;
+        margin-top: 24px;
+    }
+
+    .text-mini-sum1-hero,
+    .text-mini-sum2-hero {
+        max-width: 100%;
+        margin-top: 12px;
+        color: var(--color-text-on-primary);
+    }
+
+    .healthcareservices {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding-inline: clamp(24px, 4vw, 40px);
+        padding-block: 64px;
+        gap: 24px;
+    }
+
+    .gettoknowus {
+        display: flex;
+        flex-wrap: wrap;
+        padding-inline: clamp(24px, 4vw, 40px);
+        padding-block: 60px;
+        gap: 40px;
+    }
+
+    .myfamilyataglance {
+        display: flex;
+        flex-wrap: wrap;
+        padding-inline: clamp(24px, 4vw, 40px);
+        padding-block: 56px;
+        gap: 40px;
+    }
+
+    .testimonies {
+        display: grid;
+        padding-inline: clamp(24px, 4vw, 40px);
+        padding-block: 80px;
+    }
+
+    .doctorinfo {
+        display: grid;
+        padding-inline: clamp(24px, 4vw, 40px);
+        padding-block: 64px;
+    }
+
+    .faq {
+        padding-inline: clamp(24px, 4vw, 40px);
+        padding-block: 64px;
+    }
+
+    .footer {
+        display: grid;
+        padding-inline: clamp(24px, 4vw, 40px);
+        padding-block: 48px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding-inline: 20px;
+        padding-block: 16px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .herosection {
+        flex-direction: column;
+        align-items: stretch;
+        padding-inline: 20px;
+        padding-block: 32px;
+        gap: 24px;
+    }
+
+    .text-summary-hero {
+        width: 100%;
+    }
+
+    .information {
+        margin-top: 0;
+    }
+
+    .text-mini-sum1-hero,
+    .text-mini-sum2-hero {
+        margin-top: 10px;
+    }
+
+    .buttons {
+        margin-top: 24px;
+        flex-wrap: wrap;
+    }
+
+    .review-div {
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 24px;
+    }
+
+    .healthcareservices {
+        grid-template-columns: 1fr;
+        padding-inline: 20px;
+        padding-block: 48px;
+        gap: 20px;
+    }
+
+    .gettoknowus {
+        flex-direction: column;
+        padding-inline: 20px;
+        padding-block: 48px;
+        gap: 24px;
+    }
+
+    .myfamilyataglance {
+        flex-direction: column;
+        padding-inline: 20px;
+        padding-block: 48px;
+        gap: 24px;
+    }
+
+    .testimonies {
+        padding-inline: 20px;
+        padding-block: 64px;
+    }
+
+    .doctorinfo {
+        padding-inline: 20px;
+        padding-block: 48px;
+    }
+
+    .faq {
+        padding-inline: 20px;
+        padding-block: 48px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+        padding-inline: 20px;
+        padding-block: 40px;
+    }
+
+    .f1 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .f2 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .herosection {
+        padding-inline: 16px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .call-now-button,
+    .wa-button {
+        width: 100%;
+    }
+
+    .summary-info-hero {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .imgholder {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    .imgholder img,
+    .myfamilyataglance img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 509 / 268;
+    }
+
+    .glance-info {
+        width: 100%;
+    }
+
+    .booking-form {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .stats {
+        flex-wrap: wrap;
+        row-gap: 24px;
+    }
+
+    .stat-info {
+        flex: 1 1 140px;
+        padding-inline: 12px;
+    }
+
+    .stat-info:first-child {
+        padding-left: 12px;
+    }
+
+    .stat-info + .stat-info {
+        border-left: none;
+    }
+
+    .num {
+        font-size: clamp(28px, 9vw, 40px);
+    }
+
+    .booking-form {
+        padding: 0 16px 20px;
+    }
+
+    .form-div1 {
+        flex-wrap: wrap;
+    }
+
+    .form-field {
+        flex: 1 1 100%;
+    }
+
+    .form-pills {
+        flex-wrap: wrap;
+    }
+
+    .form-pills span {
+        flex: 1 1 auto;
+        white-space: normal;
+    }
+
+    .form-links {
+        gap: 10px;
+    }
+
+    .mainheader,
+    .text-summary-hero,
+    .card-info,
+    .subtitle {
+        overflow-wrap: anywhere;
+    }
+
+    .mainheader,
+    .text-summary-hero {
+        font-size: clamp(26px, 8vw, 34px);
+        line-height: 1.2;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .gettoknowus,
+    .myfamilyataglance,
+    .healthcareservices,
+    .testimonies,
+    .doctorinfo,
+    .faq,
+    .footer {
+        padding-inline: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .herosection {
+        width: 100%;
+        overflow-x: clip;
+    }
+
+    .herosection > * {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .text-summary-hero {
+        width: 100%;
+        font-size: clamp(32px, 10vw, 48px);
+        line-height: 1.15;
+        overflow-wrap: anywhere;
+    }
+
+    .information,
+    .text-mini-sum1-hero,
+    .text-mini-sum2-hero {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .text-mini-sum1-hero {
+        font-size: clamp(18px, 5vw, 22px);
+    }
+
+    .text-mini-sum2-hero {
+        font-size: clamp(16px, 4.5vw, 20px);
+    }
+}
+
+@media (max-width: 375px) {
+
+    .herosection,
+    .gettoknowus,
+    .myfamilyataglance,
+    .healthcareservices,
+    .testimonies,
+    .doctorinfo,
+    .faq,
+    .footer {
+        padding-inline: 16px;
+    }
+
+    .text-summary-hero {
+        font-size: clamp(28px, 9vw, 34px);
+    }
+
+    .service-cards {
+        flex-basis: 100%;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}

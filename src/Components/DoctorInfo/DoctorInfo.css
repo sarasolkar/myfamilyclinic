@@ -1,0 +1,263 @@
+.doctorinfo {
+    background: #E9F4F2;
+}
+
+.doctorinfo .mainheader {
+    font-family: var(--font-primary);
+    font-weight: 700;
+    margin: 8px 0 0;
+    color: #002944;
+}
+
+.subtitle-doctorinfo {
+    font-family: var(--font-primary);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: #405A6D;
+    max-width: 740px;
+    margin: 14px 0 0;
+}
+.subtitle-doctorinfo + .subtitle-doctorinfo {
+    font-size: 16px;
+    line-height: 24px;
+    margin-top: 8px;
+    max-width: none;
+}
+
+.doctors {
+    display: flex;
+    gap: 32px;
+    align-items: stretch;
+    margin-top: 48px;
+}
+
+.doctor {
+    display: flex;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 351px;
+    border: 1px solid #D4E1DE;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #FFFFFF99, #FFFFFF40);
+    box-shadow: 0 8px 24px rgba(0, 41, 68, 0.06);
+    overflow: hidden;
+}
+
+.doctor-img {
+    flex: 0 0 42%;
+}
+.doctor-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+
+.info-doctor-div {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+}
+
+.info-doctor-div .miniheader {
+    margin: 0 0 8px;
+}
+
+.doc-header {
+    font-family: var(--font-primary);
+    margin: 0 0 4px;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #002944;
+}
+
+.doc-title {
+    font-family: var(--font-primary);
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #087F83;
+}
+
+.doc-info {
+    font-family: var(--font-primary);
+    margin: 0 0 18px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #405A6D;
+}
+
+.doc-ptrs {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 6px;
+}
+.doc-ptrs li {
+    font-family: var(--font-primary);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #405A6D;
+}
+.doc-ptrs li::before {
+    content: "";
+    flex: 0 0 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #087F83;
+}
+
+.redirect {
+    margin-top: auto;
+    padding-top: 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 22px;
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    color: #087F83;
+    text-decoration: none;
+}
+.redirect svg {
+    flex-shrink: 0;
+    transition: transform 0.2s;
+}
+.redirect:hover svg {
+    transform: translateX(4px);
+}
+
+.doctor-hr {
+    border: 0;
+    border-top: 1px solid #D4E1DE;
+    margin: 64px 0 0;
+}
+
+.footer-doc {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding-top: 28px;
+}
+
+.footer-doc-text {
+    font-family: var(--font-primary);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: #405A6D;
+    max-width: 800px;
+    margin: 0;
+}
+
+.footer-doc-btn {
+    flex-shrink: 0;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 700;
+    color: #FFFFFF;
+    background: #087F83;
+    padding: 18px 36px;
+    border: 0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.footer-doc-btn:hover {
+    background: #066a6d;
+}
+
+@media (max-width: 1100px) {
+    .doctors {
+        gap: 20px;
+    }
+    .info-doctor-div {
+        padding: 24px;
+    }
+    .doc-header {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 900px) {
+    .doctors {
+        flex-direction: column;
+        margin-top: 32px;
+    }
+    .doctor {
+        flex: none;
+        min-height: 0;
+    }
+    .doctor-img {
+        flex: 0 0 38%;
+    }
+    .info-doctor-div {
+        padding: 28px;
+    }
+    .doc-header {
+        font-size: 26px;
+    }
+    .doctor-hr {
+        margin-top: 48px;
+    }
+}
+
+@media (max-width: 640px) {
+    .subtitle-doctorinfo {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .subtitle-doctorinfo + .subtitle-doctorinfo {
+        font-size: 15px;
+        line-height: 22px;
+    }
+
+    .doctor {
+        flex-direction: column;
+    }
+    .doctor-img {
+        flex: none;
+        height: 300px;
+    }
+    .doctor-img img {
+        object-position: top center;
+    }
+    .info-doctor-div {
+        padding: 22px 20px 24px;
+    }
+    .doc-header {
+        font-size: 24px;
+    }
+    .redirect {
+        padding-top: 20px;
+    }
+
+    .doctor-hr {
+        margin-top: 40px;
+    }
+    .footer-doc {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding-top: 24px;
+    }
+    .footer-doc-text {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .footer-doc-btn {
+        width: 100%;
+        padding: 16px 24px;
+    }
+}

@@ -1,0 +1,32 @@
+
+.miniheader{
+    margin-bottom: 16px;
+    margin-top: 0;
+    max-width: 1198px;
+    font-size: var(--font-xs);
+    width: 100%;
+    line-height: 15.4px;
+    letter-spacing: 1.4px;
+}
+
+.mainheader{
+    margin-top: 0;
+    margin-bottom: 58px;
+    font-size: 48px;
+    line-height: 55.2px;
+    letter-spacing: 0%;
+    
+}
+
+.healthcareservices{
+    background-color: var(--color-background-light);
+}
+
+.card-info{
+    height: 75px;
+    line-height: 25px;
+    margin-top: 0px;
+    margin-bottom: 24px;
+}
+
+

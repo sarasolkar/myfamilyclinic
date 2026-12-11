@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+.booking-form {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 476px;
+    height: auto;
+    align-self: flex-start;
+    padding: 0 32px 24px;
+    background: var(--color-background);
+    border-radius: 18px;
+    box-shadow: var(--shadow-form);
+}
+
+.form-title {
+    margin-top: 34px;
+    margin-bottom: 0;
+    font-family: var(--font-second);
+    font-size: 23px;
+    font-weight: var(--weight-bold);
+    line-height: 29.9px;
+    letter-spacing: var(--letter-spacing-reg);
+    color: var(--color-text-primary);
+}
+
+.form-info {
+    margin-top: 6px;
+    margin-bottom: 0;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: var(--weight-regular);
+    line-height: var(--line-height-form-text);
+    color: var(--color-text-secondary);
+}
+
+.disclaimer {
+    box-sizing: border-box;
+    margin-top: 12px;
+    margin-bottom: 0;
+    padding: 10px 12px;
+    font-family: var(--font-primary);
+    font-size: var(--font-xs);
+    font-weight: var(--weight-regular);
+    line-height: var(--line-height-form-text);
+    color: var(--color-disclaimer-text);
+    background: var(--color-disclaimer-background);
+    border: 1px solid var(--color-disclaimer-border);
+    border-radius: var(--border-radius-form-disc);
+}
+
+.form-div1 {
+    display: flex;
+    gap: 12px;
+}
+
+.form-field {
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 14px;
+}
+
+.form-field label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 7px;
+    font-family: var(--font-primary);
+    font-size: var(--font-xs);
+    font-weight: var(--weight-bold);
+    line-height: var(--line-height-form-input);
+    color: var(--color-text-primary);
+}
+
+.form-field input,
+.form-field select {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    height: 46px;
+    padding: 0 12px;
+    margin: 0;
+    font-family: var(--font-primary);
+    font-size: var(--font-sm);
+    font-weight: var(--weight-regular);
+    line-height: normal;
+    color: var(--color-text-primary);
+    text-overflow: ellipsis;
+    border: 1px solid var(--color-border-secondary);
+    border-radius: var(--border-radius-form-input);
+    background: var(--color-background);
+}
+
+.form-field input::placeholder {
+    color: var(--color-text-placeholder);
+    font-size: 15px;
+}
+
+.form-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-family: var(--font-primary);
+    font-size: 13px;
+    font-weight: var(--weight-regular);
+    line-height: 17.4px;
+    color: var(--color-text-secondary);
+}
+
+.form-check input {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.form-check a {
+    font-weight: var(--weight-bold);
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.form-pills {
+    box-sizing: border-box;
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-family: var(--font-primary);
+    font-size: var(--font-xs);
+    font-weight: var(--weight-medium);
+}
+
+.form-pills span {
+    display: flex;
+    flex: 1 1 0;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 8px 4px;
+    text-align: center;
+    white-space: nowrap;
+    line-height: var(--line-height-form-text);
+    color: var(--color-primary);
+    background: var(--color-button-backgrounds);
+    border-radius: var(--border-radius-services-form);
+}
+
+.form-button {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+    height: 50px;
+    padding: 0 20px;
+    font-family: var(--font-primary);
+    font-size: var(--font-sm);
+    font-weight: var(--weight-bold);
+    color: var(--color-text-on-primary);
+    background: var(--color-appointment-book-form-background);
+    border: none;
+    border-radius: var(--border-radius-button);
+    cursor: pointer;
+}
+
+.form-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 14px 0;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.form-links a {
+    font-family: var(--font-primary);
+    font-size: var(--font-sm);
+    font-weight: var(--weight-regular);
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-family: var(--font-primary);
+    font-size: 11px;
+    line-height: 1.4;
+    font-weight: var(--weight-regular);
+    color: var(--color-primary);
+}
+.form-links a + a{
+    padding-left: 14px;
+    border-left: 1px solid var(--color-border);
+    line-height: 1.2;
+}
+
+.form-footer > * + *{
+    padding-left: 12px;
+    border-left: 1px solid var(--color-border);
+}
+
+.form-error {
+    margin: 6px 0 0;
+    font-family: var(--font-primary);
+    font-size: 12px;
+    line-height: 16px;
+    color: #C62828;
+}

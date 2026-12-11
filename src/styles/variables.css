@@ -1,0 +1,185 @@
+:root{
+    
+    /*BASIC COLORS IN BACKGROUND ETC*/
+    /*Primary buttons, links, mini headers, 
+    highlights and interactive elements*/
+    --color-primary : #087F83;
+    /*
+    Gradient highlights and hover states
+    */
+    --color-primary-light: #16B6B0;
+    /*Darker gradient sections and button gradients*/
+    --color-primary-dark : #007383;
+    /*Informational text, descriptions, location text and secondary content*/
+    --color-secondary:#405A6D;
+    /*Submit button gradient and visual highlights*/
+     --color-accent : #00CBE7;
+    /*Navbar, cards, content sections and general backgrounds*/
+    --color-background : #FFFFFF;
+    /*Light section backgrounds, especially Clinic at a Glance*/
+    --color-background-light:#F6FAFA;
+    /*Get to Know Us section backgrounds*/
+    --color-background-secondary:#EAF5F2;
+    /*FAQ containers and information divs*/
+    --color-background-tertiary:#E7F3F0;
+    /*Cards, doctor information containers and content boxes*/
+    --color-surface : #FFFFFF;
+    /*Semi-transparent doctor information cards*/
+    --color-surface-transparent: #FFFFFF73;
+
+    /*Texts*/
+    /*Main headings, subheadings, doctor names and important text*/
+    --color-text-primary : #002944;
+    /*Paragraphs, descriptions, FAQ answers and supporting information*/
+    --color-text-secondary : #405A6D;
+    /*Text on teal backgrounds and buttons*/
+    --color-text-on-primary: #FFFFFF;
+    /*Footer descriptions and secondary footer content*/
+    --color-text-muted : #BCD3D9;
+    /*Footer mini headers*/
+    --color-text-accent : #8ACDC9;
+    /*Input placeholder text*/
+    --color-text-placeholder : #779198;
+    /*Hero Page Read our Reviews*/
+    --color-text-read-rev : #FFA812;
+    
+    /*BORDER*/
+    /*Section dividers and horizontal lines*/
+    --color-border: #D4E1DE;
+    /*Testimonial card borders and dividers*/
+    --color-border-light : #E3DFD7;
+    /*FAQ borders and separators*/
+    --color-border-secondary:#C5D9D7;
+    /*Clinic at a Glance divs border*/
+    --color-border-accent : #B7D4CE;
+
+
+
+    /* FORM DISCLAIMER COLORS */
+    --color-disclaimer-text: #90600A;
+    --color-disclaimer-background: #FFF8E5;
+    --color-disclaimer-border: #E9CA7B;
+    
+
+    /*Individual Div Elements*/
+    /*Google review text and highlights*/
+    --color-review-background : #FFF8E5;
+    /*Preview-related text*/
+    --color-preview-text: #E9CA7B;
+    /*footer background*/
+    --color-footer-background : #0D3444;
+    --color-call-now-button-background : #8BAAB3;
+    /*Light teal secondary form buttons*/
+    --color-button-backgrounds : #087F831F;
+    /*Form submission button*/
+    --color-appointment-book-form-background: linear-gradient(90.78deg, #007383 -0.12%, #00CBE7 99.88%);
+    /*Book Appointment button*/
+    --color-booking-gradient : linear-gradient(93.18deg, #087F83 -0.22%, #16B6B0 99.78%);
+
+    /*Gradient for hero section*/
+    --color-hero-gradient: linear-gradient(105.37deg, #087F83 0.38%, #16B6B0 100%);
+
+
+    /*footer hr color*/
+    --color-footer-line :#41616C;
+ 
+
+
+
+    /*FONT RELATED STUFF*/
+    --font-primary : 'Source Sans 3',sans-serif;
+    --font-header: 'Poppins', sans-serif;
+    --font-second : 'Roboto',sans-serif;
+
+
+
+    /*font sizes*/
+    --font-xs:12px;
+    --font-sm:14px;
+    --font-md:16px;
+    --font-lg:18px;
+    --font-xl:20px;
+    --font-2xl:24px;
+    --font-h1 :48px;
+    --font-stats :44px;
+    --font-number:32px;
+
+
+    /*font weights*/
+    --weight-regular : 400;
+    --weight-medium : 500;
+    --weight-semibold : 600;
+    --weight-bold:700;
+
+    /*line heights*/
+    /* LINE HEIGHTS */
+    --line-height-body: 26.6px;
+    --line-height-button: 16.9px;
+    --line-height-hero-info: 25px;
+    --line-height-page-heading: 44.8px;
+    --line-height-doctor-title: 19.6px;
+    --line-height-form-info: 24px;
+    --line-height-form-text: 21px;
+    --line-height-mini-heading: 15.6px;
+    --line-height-secondary-text: 22.5px;
+    --line-height-secondary-heading: 28px;
+    --line-height-doctor-name: 33.8px;
+    --line-height-section-heading: 54.24px;
+    --line-height-testimonial: 25.5px;
+    --line-height-clinic-heading: 57.6px;
+    --line-height-clinic-subheading: 26.35px;
+    --line-height-stats-label: 18.2px;
+    --line-height-stats-text: 17.4px;
+    --line-height-custom-18: 18px;
+    --line-height-about-heading: 51.98px;
+    --line-height-form-input: 14.3px;
+    --line-height-form-button-info: 26.6px;
+
+    /*letter spacing*/
+    --letter-spacing-reg : 0%;
+    --letter-spacing-ourhs : 1.1px;
+    --letter-spacing-doctor-minihd : 1.4px;
+
+    /* spacing vars*/
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+    --spacing-3xl: 64px;
+
+
+    /*BORDER*/
+    --border-width : 1px;
+    --border-color-faq: #C5D9D7;
+    --border-color-footer:#C5D9D7;
+    --border-radius-button : 10px;/*book appt, call us*/
+    --border-radius-faq:14px;
+    --border-radius-doctor-vid-div:18px;
+    --border-radius-testimonies-images:16px;
+    --border-radius-form-disc :8px;
+    --border-radius-form-input:6px;
+    --border-radius-services-form:100px;
+    --border-radius-summary-info:20px;
+
+    /*breakpoints*/
+    --breakpoint-mobile: 480px;
+    --breakpoint-tablet: 768px;
+    --breakpoint-desktop: 1024px;
+    --breakpoint-large: 1440px;
+
+    /*z-index*/
+    --z-index-dropdown: 10;
+    --z-index-sticky: 20;
+    --z-index-overlay: 30;
+    --z-index-modal: 40;
+    --z-index-tooltip: 50;
+
+
+    /*shadow*/
+    --shadow-form: 0px 18px 40px 0px #05212B1F;
+    --shadow-doctor: 0px 10px 30px 0px #1A404D0D;
+
+
+}

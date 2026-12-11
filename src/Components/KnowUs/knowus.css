@@ -1,0 +1,228 @@
+.gettoknowus{
+  background-color: var(--color-background-secondary);
+}
+
+.gettoknowus .doc-img {
+  flex: 0 0 clamp(300px, 33.75vw, 486px);
+  width: 100%;
+  height: auto;
+  aspect-ratio: 432 / 570;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 24px;
+  display: block;
+}
+   
+
+
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: clamp(24px, 4vw, 56px);
+  row-gap: clamp(20px, 2.5vw, 32px);
+  width: 100%;
+}
+
+.info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.info-card-icon {
+  width: 18.701627731323242px;
+  height: 16.684158325195312px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.info-card-content {
+  min-width: 0;
+}
+
+.info-card-title {
+  margin: 0 0 4px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 18px;
+  color: #002944;
+}
+
+.info-card-text {
+  margin: 0;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 17.4px;
+  color: #4a6275;
+}
+
+@media (max-width: 600px) {
+  .info-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.miniheader{
+    margin-bottom: 0;
+}
+
+.gettoknowus .mainheader{
+    margin-top: 19px;
+    margin-bottom: 0;
+}
+
+.subheader{
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+
+.gettoknowus .card-info {
+    height: auto;
+    max-height: none;
+    max-width: 661px;
+    line-height: 1.6;      
+    letter-spacing: 0;
+    margin: 0 0 16px;       
+}
+
+
+.info-cards{
+    margin-top: 54px;
+    margin-bottom: 0;
+
+}
+
+.knowus-buttons{
+    display: flex;
+    margin-bottom: 0;
+
+
+}
+
+.gettoknowus .book-button{
+    margin-top: 16px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 22px;
+    width: 212px;
+    height: 50px;
+    padding: 0 20px;
+    font-family: var(--font-primary);
+    font-size: var(--font-sm);
+    font-weight: var(--weight-bold);
+    color: var(--color-text-on-primary);
+    background: var(--color-booking-gradient);
+    border: none;
+    border-radius: var(--border-radius-button);
+    cursor: pointer;
+}
+
+.call-our-clinic-div{
+    border: none;
+    background-color: transparent;
+    margin-top: 16px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:125px;
+    height: 50px;
+    font-family: var(--font-primary);
+    font-size: var(--font-sm);
+    font-weight: var(--weight-bold);
+    color: var(--color-primary);
+    border: none;
+    cursor: pointer;
+}
+
+.disc{
+    margin-top: 20px;
+    font-family: var(--font-primary);
+    font-weight: var(--weight-regular);
+    font-size: var(--font-sm);
+    line-height: 20.15px;
+    letter-spacing: var(--letter-spacing-reg);
+    color: var(--color-text-secondary);
+
+}
+
+.gettoknowus .doc-img{
+    max-width: 100%;
+}
+
+.knowus-buttons{
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 22px;
+}
+
+.gettoknowus .book-button{
+    margin-right: 0;
+    min-width: 212px;
+    width: auto;
+}
+
+.call-our-clinic-div{
+    min-width: 125px;
+    width: auto;
+}
+
+@media (max-width: 1024px){
+    .gettoknowus .doc-img{
+        flex: none;
+        width: 100%;
+        max-width: 420px;
+        margin-inline: auto;
+    }
+
+    .gettoknowus .card-info{
+        max-width: 100%;
+    }
+
+    .info-cards{
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 768px){
+    .gettoknowus .doc-img{
+        max-width: 100%;
+        aspect-ratio: 4 / 5;
+        border-radius: 20px;
+    }
+
+    .info-cards{
+        margin-top: 32px;
+        row-gap: 20px;
+    }
+
+    .info-card-title,
+    .info-card-text{
+        font-size: 14px;
+        line-height: 20px;
+    }
+}
+
+@media (max-width: 480px){
+    .knowus-buttons{
+        flex-direction: column;
+        align-items: stretch;
+        row-gap: 0;
+    }
+
+    .gettoknowus .book-button,
+    .call-our-clinic-div{
+        width: 100%;
+        min-width: 0;
+    }
+
+    .disc{
+        margin-top: 16px;
+    }
+}

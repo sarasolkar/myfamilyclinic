@@ -1,0 +1,181 @@
+
+.summary-info-hero-text{
+    font-family: var(--font-primary);
+    font-weight: var(--weight-bold);
+    font-size: var(--font-xs);
+    letter-spacing: var(--letter-spacing-reg);
+    line-height: var(--line-height-form-input);
+    height: 15px;
+}
+
+.text-summary-hero {
+    font-family: var(--font-header);
+    font-size: var(--font-h1);
+    line-height: 1.1;
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-on-primary);
+}
+    
+.text-mini-sum1-hero{
+    font-family: var(--font-primary);
+    font-size: var(--font-xl);
+    font-weight: var(--weight-bold);
+    line-height: var(--line-height-body);
+    letter-spacing: var(--letter-spacing-reg);
+    color: var(--color-text-on-primary);
+}
+.text-mini-sum2-hero{
+    font-family: var(--font-primary);
+    font-size: var(--font-xl);
+    font-weight: var(--weight-regular);
+    line-height: var(--line-height-hero-info);
+    letter-spacing: var(--letter-spacing-reg);
+    color: var(--color-text-on-primary);
+}
+
+.call-now-button p{
+    
+    font-family: var(--font-primary);
+    font-weight: var(--weight-bold);
+    font-size: var(--font-sm);
+    letter-spacing: var(--letter-spacing-reg);
+    color: var(--color-primary);
+    
+}
+
+.wa-button p{
+    
+    font-family: var(--font-primary);
+    font-weight: var(--weight-bold);
+    font-size: var(--font-sm);
+    letter-spacing: var(--letter-spacing-reg);
+    color: var(--color-text-on-primary);
+    
+}
+
+.review-link a{
+    font-family: var(--font-primary);
+    font-weight: var(--weight-bold);
+    font-size: var(--font-sm);
+    letter-spacing: var(--letter-spacing-reg);
+    line-height: var(--line-height-button);
+    color: var(--color-text-read-rev);
+}
+
+.miniheader{
+    font-family: var(--font-primary);
+    font-weight: var(--weight-bold);
+    color: var(--color-primary);
+}
+
+.mainheader{
+
+    font-family: var(--font-second);
+    font-weight: var(--weight-bold);
+    color: var(--color-text-primary);
+    
+}
+
+.card-header{
+    font-family:var(--font-primary);
+    font-weight: var(--weight-bold);
+    font-size: var(--font-2xl);
+    line-height: 100%;
+    letter-spacing: var(--letter-spacing-ourhs);
+    margin-bottom: 8px;
+    margin-top: 0;
+
+}
+
+.card-info{
+    
+    font-family: var(--font-second);
+    font-weight: var(--weight-regular);
+    font-size: var(--font-md);
+    letter-spacing: 0%;
+    color: #747474;
+}
+
+.service-cards a {
+    font-family: var(--font-primary);
+    font-weight: var(--weight-bold);
+    font-size: 14px;
+    line-height: 19.5px;
+    letter-spacing: var(--letter-spacing-reg);
+    color: var(--color-primary);
+    text-decoration: none;
+
+}
+
+
+
+.subheader{
+    font-family: var(--font-primary);
+    font-weight: var(--weight-bold);
+    font-size: 20px;
+    line-height: 26.6px;
+    letter-spacing: var(--letter-spacing-reg);
+    color: var(--color-text-primary);
+}
+
+
+.t-header{
+    font-family: var(--font-primary);
+    font-weight: var(--weight-bold);
+    font-size: 48px;
+    line-height: 54.24px;
+    letter-spacing: 0%;
+    color: var(--color-text-on-primary);
+}
+
+.t-subtitle{
+    font-family: var(--font-primary);
+    font-weight: var(--weight-regular);
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 0%;
+    color: var(--color-text-on-primary);
+}
+
+
+.subheader1{
+    font-family: var(--font-primary);
+    font-weight: var(--weight-bold);
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: var(--letter-spacing-reg);
+    color: var(--color-text-primary);
+}
+
+.subheader2{
+    font-family: var(--font-primary);
+    font-weight: var(--weight-regular);
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: var(--letter-spacing-reg);
+    color: #405A6D;
+
+}
+
+.miniheader1{
+    font-family: var(--font-primary);
+    font-size: 12px;
+    font-weight: var(--weight-bold);
+    line-height: 15.6px;
+    letter-spacing: 1.4px;
+    color: var(--color-primary);
+    color: #8ACDC9;
+}
+
+
+
+.mainheader1{
+
+    font-family: var(--font-primary);
+    font-weight: var(--weight-bold);
+    font-size: 40px;
+    line-height: 44.8px;
+    color: white;
+    
+}
+

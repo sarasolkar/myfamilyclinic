@@ -1,0 +1,135 @@
+header { 
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: white;
+}
+.location,
+.telephone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-primary);
+    white-space: nowrap;
+    
+}
+
+.location {
+    font-family: var(--font-primary);
+    font-size: var(--font-2xl);
+    font-weight: var(--weight-regular);
+    color: var(--color-secondary);
+    font-size: clamp(16px, 1.67vw, var(--font-2xl));
+}
+
+.telephone {
+    font-size: var(--font-number);
+    font-family: var(--font-primary);
+    font-weight: var(--weight-bold);
+    color: var(--color-primary);
+    font-size: clamp(16px, 2.2vw, var(--font-number));
+}
+
+.navbar-items{
+    display: flex;
+    align-items: center;
+    gap: clamp(16px, 3.26vw, 47px);
+}
+
+
+
+.location img,
+.location svg,
+.telephone img,
+.telephone svg{
+    flex-shrink: 0;
+}
+
+@media (max-width: 1024px){
+    .logo{
+        height: 64px;
+    }
+
+    .navbar-items{
+        gap: 24px;
+    }
+
+    .location{
+        font-size: 16px;
+    }
+
+    .telephone{
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px){
+    header .navbar{
+        flex-wrap: nowrap;
+        height: auto;
+        padding-block: 12px;
+        gap: 12px;
+    }
+
+    .logo{
+        height: 48px;
+    }
+
+    .navbar-items{
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 6px 16px;
+    }
+
+    .telephone{
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 600px){
+    header .navbar{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding-block: 10px;
+    }
+
+    .navbar-items{
+        width: 100%;
+        justify-content: space-between;
+        gap: 6px 12px;
+    }
+
+    .location{
+        font-size: 14px;
+        gap: 6px;
+    }
+
+    .telephone{
+        font-size: 16px;
+        gap: 6px;
+    }
+
+    .location img,
+    .location svg,
+    .telephone img,
+    .telephone svg{
+        width: 16px;
+        height: 16px;
+    }
+}
+
+@media (max-width: 360px){
+    .location{
+        font-size: 13px;
+    }
+
+    .telephone{
+        font-size: 15px;
+    }
+}
+
+section,
+[id]{
+    scroll-margin-top: 110px;
+}

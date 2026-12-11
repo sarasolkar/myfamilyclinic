@@ -1,0 +1,127 @@
+.herosection{
+    background: var(--color-hero-gradient);
+}
+ 
+.summary-info-hero{
+
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-inline: 24px;
+    width: 230px;
+    height: 34px;
+    white-space: nowrap;
+    color: var(--color-primary);
+    background-color: var(--color-text-on-primary);
+    border-radius: var(--border-radius-summary-info);
+    margin-bottom: clamp();
+}
+
+.call-now-button {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    width: 158px;
+    height: 50px;
+    
+    padding: 4px 8px 4px 4px;
+    background: var(--color-background);
+    border: none;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.call-now-button-div {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 22px;
+}
+
+.call-now-button-div img {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+}
+
+.call-now-button-div p {
+    margin: 0;
+}
+
+.buttons{
+    box-sizing: border-box;
+    display: flex;
+    align-items: start;
+    margin-top: 36px;
+    gap: 8px;
+    width: fit-content;
+}
+
+
+
+.wa-button {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    width: 166px;
+    height: 50px;
+    background-color: transparent;
+    padding: 4px 8px 4px 4px;
+    border: solid 1px white;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.wa-div {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 22px;
+}
+
+.wa-div img {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+}
+
+.wa-div p {
+    margin: 0;
+}
+
+.review-div{
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;        
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+    
+}
+.review-container {
+  display: flex;
+  padding: 0;
+}
+
+.avatar {
+    flex-shrink: 0;         
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid white;
+    margin-left: -22px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.avatar:first-child {
+  margin: 0;
+}
+
+.review-link{
+    margin: 0;           
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+}
