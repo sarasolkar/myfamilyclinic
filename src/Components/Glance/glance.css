@@ -1,17 +1,13 @@
 .glance-info {
     flex: 1 1 0;
-    min-width: 0;
+    min-width: 0;           
 }
 
-.myfamilyataglance {
-    align-items: center;
-}
-
-.myfamilyataglance .mainheader {
+.myfamilyataglance .mainheader{
     margin-bottom: 0;
 }
 
-.myfamilyataglance .subtitle {
+.subtitle {
     margin-top: 16px;
     font-family: var(--font-primary);
     font-weight: var(--weight-regular);
@@ -19,27 +15,23 @@
     color: var(--color-text-secondary);
 }
 
-.myfamilyataglance .stats {
+.stats {
     display: flex;
     margin-top: 64px;
 }
 
-.myfamilyataglance .stat-info {
+.stat-info {
     flex: 1 1 0;
     min-width: 0;
     padding-inline: 24px;
     text-align: center;
 }
 
-.myfamilyataglance .stat-info:first-child {
-    padding-left: 0;
-}
-
-.myfamilyataglance .stat-info + .stat-info {
+.stat-info + .stat-info {
     border-left: 1px solid var(--color-border);
 }
 
-.myfamilyataglance .num {
+.num {
     margin: 0;
     font-family: var(--font-primary);
     font-weight: var(--weight-bold);
@@ -48,7 +40,7 @@
     color: var(--color-primary);
 }
 
-.myfamilyataglance .desc {
+.desc {
     margin: 8px 0 0;
     font-family: var(--font-primary);
     font-weight: var(--weight-bold);
@@ -56,7 +48,15 @@
     color: var(--color-text-primary);
 }
 
-.imgholder video,
+.myfamilyataglance {
+    align-items: center;  
+}
+
+.imgholder {
+    flex: 0 1 509px;
+    min-width: 0;
+}
+
 .imgholder img {
     display: block;
     width: 100%;
@@ -66,48 +66,51 @@
     object-fit: cover;
 }
 
-@media (max-width: 768px) {
-    .myfamilyataglance .stats {
+.stat-info:first-child {
+    padding-left: 0;
+}
+
+@media (max-width: 768px){
+    .stats{
         margin-top: 40px;
     }
 
-    .imgholder video,
-    .imgholder img {
+    .imgholder img{
         margin-top: 32px;
     }
 }
 
-@media (max-width: 480px) {
-    .myfamilyataglance .stat-info {
+@media (max-width: 480px){
+    .stat-info{
         padding-inline: 8px;
     }
 
-    .myfamilyataglance .stat-info:first-child {
+    .stat-info:first-child{
         padding-left: 0;
     }
 
-    .myfamilyataglance .num {
+    .num{
         font-size: clamp(22px, 7vw, 30px);
     }
 
-    .myfamilyataglance .desc {
+    .desc{
         font-size: 13px;
         line-height: 18px;
-        overflow-wrap: break-word;
+        overflow-wrap: anywhere;
     }
 
-    .myfamilyataglance .subtitle {
+    .subtitle{
         font-size: 18px;
         line-height: 26px;
     }
 }
 
-@media (max-width: 360px) {
-    .myfamilyataglance .num {
+@media (max-width: 360px){
+    .num{
         font-size: 20px;
     }
 
-    .myfamilyataglance .stat-info {
+    .stat-info{
         padding-inline: 4px;
     }
 }
