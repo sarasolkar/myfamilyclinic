@@ -1,6 +1,6 @@
 .glance-info {
     flex: 1 1 0;
-    min-width: 0;           
+    min-width: 0;
 }
 
 .myfamilyataglance .mainheader{
@@ -18,13 +18,18 @@
 .stats {
     display: flex;
     margin-top: 64px;
+    container-type: inline-size;
 }
 
 .stat-info {
     flex: 1 1 0;
     min-width: 0;
-    padding-inline: 24px;
+    padding-inline: clamp(8px, 2cqw, 24px);
     text-align: center;
+}
+
+.stat-info:first-child {
+    padding-left: 0;
 }
 
 .stat-info + .stat-info {
@@ -35,8 +40,9 @@
     margin: 0;
     font-family: var(--font-primary);
     font-weight: var(--weight-bold);
-    font-size: clamp(32px, 3.6vw, 52px);
+    font-size: clamp(20px, 7cqw, 52px);
     line-height: 1.1;
+    white-space: nowrap;
     color: var(--color-primary);
 }
 
@@ -49,7 +55,7 @@
 }
 
 .myfamilyataglance {
-    align-items: center;  
+    align-items: center;
 }
 
 .imgholder {
@@ -66,10 +72,6 @@
     object-fit: cover;
 }
 
-.stat-info:first-child {
-    padding-left: 0;
-}
-
 @media (max-width: 768px){
     .stats{
         margin-top: 40px;
@@ -81,18 +83,6 @@
 }
 
 @media (max-width: 480px){
-    .stat-info{
-        padding-inline: 8px;
-    }
-
-    .stat-info:first-child{
-        padding-left: 0;
-    }
-
-    .num{
-        font-size: clamp(22px, 7vw, 30px);
-    }
-
     .desc{
         font-size: 13px;
         line-height: 18px;
@@ -102,15 +92,5 @@
     .subtitle{
         font-size: 18px;
         line-height: 26px;
-    }
-}
-
-@media (max-width: 360px){
-    .num{
-        font-size: 20px;
-    }
-
-    .stat-info{
-        padding-inline: 4px;
     }
 }
