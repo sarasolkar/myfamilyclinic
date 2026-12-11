@@ -1,9 +1,19 @@
-.herosection{
+.herosection {
     background: var(--color-hero-gradient);
 }
- 
-.summary-info-hero{
 
+/* LEFT COLUMN: allow it to shrink so nothing spills under the form */
+.information {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+/* RIGHT COLUMN (BookingForm wrapper): never get squeezed */
+.herosection > :last-child {
+    flex-shrink: 0;
+}
+
+.summary-info-hero {
     box-sizing: border-box;
     display: flex;
     align-items: flex-start;
@@ -15,7 +25,18 @@
     color: var(--color-primary);
     background-color: var(--color-text-on-primary);
     border-radius: var(--border-radius-summary-info);
-    margin-bottom: clamp();
+}
+
+/* ---------- BUTTONS ---------- */
+.buttons {
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    margin-top: 36px;
+    gap: 8px;
+    width: fit-content;
+    max-width: 100%;
 }
 
 .call-now-button {
@@ -24,7 +45,6 @@
     align-items: center;
     width: 158px;
     height: 50px;
-    
     padding: 4px 8px 4px 4px;
     background: var(--color-background);
     border: none;
@@ -48,17 +68,6 @@
 .call-now-button-div p {
     margin: 0;
 }
-
-.buttons{
-    box-sizing: border-box;
-    display: flex;
-    align-items: start;
-    margin-top: 36px;
-    gap: 8px;
-    width: fit-content;
-}
-
-
 
 .wa-button {
     box-sizing: border-box;
@@ -90,22 +99,31 @@
     margin: 0;
 }
 
-.review-div{
+/* ---------- REVIEWS (avatars + link on one row, like Figma) ---------- */
+.herosection .review-div {
     box-sizing: border-box;
+    position: relative;
     display: flex;
-    flex-wrap: wrap;        
+    flex-wrap: nowrap;
     align-items: center;
-    gap: 12px;
+    justify-content: flex-start;
+    gap: 16px;
     margin-top: 24px;
-    
+    width: fit-content;
+    max-width: 100%;
 }
-.review-container {
-  display: flex;
-  padding: 0;
+
+.herosection .review-container {
+    position: relative;
+    display: flex;
+    flex: 0 0 auto;
+    width: max-content;      /* stops the avatars collapsing under the link */
+    min-width: max-content;
+    padding: 0;
 }
 
 .avatar {
-    flex-shrink: 0;         
+    flex-shrink: 0;
     width: 58px;
     height: 58px;
     border-radius: 50%;
@@ -116,12 +134,44 @@
 }
 
 .avatar:first-child {
-  margin: 0;
+    margin-left: 0;
 }
 
-.review-link{
-    margin: 0;           
-    color: white;
-    text-decoration: none;
+.herosection .review-link {
+    position: relative;
+    flex: 0 0 auto;
+    margin: 0;
     white-space: nowrap;
+}
+
+.herosection .review-link a {
+    position: relative;
+    display: inline-block;
+    margin: 0;
+    color: white;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* kill the stray circle: any pseudo-element on the link or its wrapper */
+.herosection .review-link::before,
+.herosection .review-link::after,
+.herosection .review-link a::before,
+.herosection .review-link a::after,
+.herosection .review-div::before,
+.herosection .review-div::after,
+.herosection .review-container::before,
+.herosection .review-container::after {
+    content: none !important;
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .herosection .review-div {
+        flex-wrap: wrap;
+    }
+
+    .herosection .review-link {
+        white-space: normal;
+    }
 }

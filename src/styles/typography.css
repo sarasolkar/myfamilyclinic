@@ -18,9 +18,9 @@
     
 .text-mini-sum1-hero{
     font-family: var(--font-primary);
-    font-size: var(--font-xl);
+    font-size: 24px;
     font-weight: var(--weight-bold);
-    line-height: var(--line-height-body);
+    line-height: 27.5px;
     letter-spacing: var(--letter-spacing-reg);
     color: var(--color-text-on-primary);
 }
@@ -59,11 +59,12 @@
     font-size: var(--font-sm);
     letter-spacing: var(--letter-spacing-reg);
     line-height: var(--line-height-button);
-    color: var(--color-text-read-rev);
+    color: white;
 }
 
 .miniheader{
     font-family: var(--font-primary);
+    font-size: 48px;
     font-weight: var(--weight-bold);
     color: var(--color-primary);
 }

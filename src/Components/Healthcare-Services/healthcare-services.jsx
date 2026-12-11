@@ -26,7 +26,7 @@ function Healthcare(){
                        Check-ups, cleaning, fillings, root canal treatment, crowns and preventive dentistry.
                     </p>
                     <div>
-                        <a href="">Book Dental Appointment  ➜</a>
+                        <button className='buttons-hs'>Book Dental Appointment  ➜</button>
                     </div>
                 </div>
                  <div className="service-cards">
@@ -38,7 +38,7 @@ function Healthcare(){
                        Back pain, knee pain, neck pain, joint stiffness, rehabilitation and mobility care.
                     </p>
                     <div>
-                        <a href="">Book Physiotherapy Appointment  ➜</a>
+                        <button className='buttons-hs'>Book Physiotherapy Appointment  ➜</button>
                     </div>
                 </div>
                  <div className="service-cards">
@@ -50,7 +50,7 @@ function Healthcare(){
                        Confidential consultations for sexual health, general health and wellness concerns.
                     </p>
                     <div>
-                        <a href="">Book Men's Health Consultation  ➜</a>
+                        <button className='buttons-hs'>Book Men's Health Consultation  ➜</button>
                     </div>
                 </div>
                  <div className="service-cards">
@@ -62,7 +62,7 @@ function Healthcare(){
                        Accessible physician consultations and healthcare guidance for families.
                     </p>
                     <div>
-                        <a href="">Book Doctor Consultation  ➜</a>
+                        <button className='buttons-hs'>Book Doctor Consultation  ➜</button>
                     </div>
                 </div>
 

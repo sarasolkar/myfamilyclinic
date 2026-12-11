@@ -16,9 +16,10 @@ function Hero(){
         <section className="herosection">
             
             <div className="information">
-                <div className="summary-info-hero"><p className="summary-info-hero-text">MY FAMILY CLINIC · VIKHROLI EAST</p>
-                    </div>
-                <p className="text-summary-hero">Complete Family Healthcare, All Under One Roof </p>
+                <div className="summary-info-hero">
+                    <p className="summary-info-hero-text">MY FAMILY CLINIC · VIKHROLI EAST</p>
+                </div>
+                <p className="text-summary-hero">Complete Family Healthcare, All Under One Roof</p>
                 <p className="text-mini-sum1-hero">Trusted Dental Care, Physiotherapy & Wellness in Vikhroli East</p>
                 <p className="text-mini-sum2-hero">Quality healthcare for you and your family, delivered  with personal attention, experienced doctor and a patient-first approach.</p>
                 <div className="buttons">

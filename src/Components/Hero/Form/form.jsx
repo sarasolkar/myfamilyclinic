@@ -106,7 +106,7 @@ function BookingForm(){
 
             <div className="form-footer">
                 <span>My Family Clinic - Complete Health Centre</span>
-                <span>Tagore Nagar, Vikhroli East</span>
+                <span>Tagore Nagar - 1, Vikhroli East</span>
             </div>
         </form>
     );

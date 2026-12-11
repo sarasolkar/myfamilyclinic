@@ -5,6 +5,7 @@ import logo from '../../assets/Footer/logo1.png'
 import './footer.css';
 import { FiPhone, FiArrowRight } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
+import { FiMapPin } from "react-icons/fi";
 function Footer(){
     return(
         <>
@@ -39,6 +40,7 @@ function Footer(){
 
                 <div className="f2-indi-div2">
                     <p className="f2-header">Visit Our Clinic</p>
+                    <FiMapPin />
                     <p className="f2-text">
                         Opp. Shakuntala Hospital,<br></br> Tagore Nagar-1, Vikhroli (East),<br></br> Mumbai, Maharashtra 400083, India.
                     </p>
