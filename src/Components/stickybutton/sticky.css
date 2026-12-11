@@ -21,14 +21,14 @@
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    height: 50px;
+    height: 65px;
     padding-inline: 22px;
     border-radius: 999px;
     background: #087F83;
     color: #FFFFFF;
     font-family: var(--font-primary);
     font-weight: 700;
-    font-size: 15px;
+    font-size: 18px;
     text-decoration: none;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
 }
@@ -44,12 +44,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 52px;
-    height: 52px;
+    width: 62px;
+    height: 62px;
     border-radius: 50%;
     background: #25D366;
     color: #FFFFFF;
-    font-size: 28px;
+    font-size: 32px;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
 }
 
